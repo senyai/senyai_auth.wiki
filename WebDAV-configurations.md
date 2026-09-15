@@ -1,5 +1,5 @@
 1. [GNOME Files (Nautilus)](WebDAV-GNOME-Files-(Nautilus))
-1. [Far Manager](WebDAV-far-manager)
+1. [Far Manager](WebDAV-Far-Manager)
 1. [Finder](WebDAV-finder)
-1. [Total Commander](WebDAV-total-commander)
-1. [Windows Explorer](WebDAV-windows-explorer)
+1. [Total Commander](WebDAV-Total-Commander)
+1. [Windows Explorer](WebDAV-Windows-Explorer)
